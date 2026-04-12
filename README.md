@@ -55,7 +55,7 @@ I enjoy exploring datasets, uncovering patterns, and translating insights into a
 ## 📂 Projects
 
 - 🍔 [**BiteBliss**](https://github.com/siddhii0/BiteBliss) – Online food ordering portal with authentication, order tracking & admin panel (**PHP + MySQL**) — includes database design and structured query analysis
-- 🏥 **MediSafe (Ongoing)** – Health monitoring app with real-time data tracking and API backend (**Node.js + MongoDB + Dart**) — involves data modeling and backend analytics integration
+- 🏥 **MediSafe ** – Health monitoring app with real-time data tracking and API backend (**Node.js + MongoDB + Dart**) — involves data modeling and backend analytics integration
 
 ---
 
