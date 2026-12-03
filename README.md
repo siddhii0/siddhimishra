@@ -1,192 +1,147 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:17132B,50:44318D,100:8B5CF6&text=Siddhi%20Mishra&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20MACHINE%20LEARNING&descSize=16&descAlignY=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:17132B,50:44318D,100:8B5CF6\&text=Siddhi%20Mishra\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=45\&desc=DATA%20SCIENCE%20%7C%20AI%20%7C%20MACHINE%20LEARNING\&descSize=16\&descAlignY=65\&animation=fadeIn)" width="100%" />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=5C4AC7&width=650&lines=Hi%2C+I'm+Siddhi+Mishra+%F0%9F%91%8B;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+AI+Applications+%F0%9F%9A%80)](https://git.io/typing-svg)
 
+![Profile Views](https://komarev.com/ghpvc/?username=siddhii0&color=blue&style=flat)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddhi-mishra-a7a138283/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reach.siddhii@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siddhii0)
 
-
-\
-
-
-\<img src="[https://komarev.com/ghpvc/?username=siddhii0&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=siddhii0\&label=PROFILE%20VIEWS\&color=8B5CF6\&style=for-the-badge)" />
-
-\</div>
+</div>
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-I'm an aspiring **Data Scientist** passionate about Artificial Intelligence, Machine Learning, Data Analytics, and building intelligent technology solutions.
+I'm an **Aspiring Data Scientist** passionate about Artificial Intelligence, Machine Learning, Data Analytics, and building intelligent technology solutions.
 
-I enjoy exploring data, discovering patterns, experimenting with AI technologies, and developing applications that solve real-world problems.
+I enjoy exploring datasets, uncovering patterns, developing AI-powered applications, and transforming data into meaningful insights.
 
-- 🧠 Interested in Artificial Intelligence & Machine Learning
-- 📊 Exploring Data Analytics and Business Intelligence
-- 🐍 Working with Python, SQL and data processing libraries
-- 🤖 Building AI-powered applications and conversational agents
-- 📈 Interested in data visualization and predictive analytics
-- 🚀 Constantly experimenting, learning and building
-
----
-
-## 🧰 Tech Stack & Skills
-
-### 💻 Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,js,php,mysql&theme=dark](https://skillicons.dev/icons?i=python,java,js,php,mysql\&theme=dark)" />
-\</p>
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-\<p>
-\<img src="[https://img.shields.io/badge/Generative_AI-6C47C7?style=for-the-badge](https://img.shields.io/badge/Generative_AI-6C47C7?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/LLM_Integration-8B5CF6?style=for-the-badge](https://img.shields.io/badge/LLM_Integration-8B5CF6?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/AI_Agents-5B4BBD?style=for-the-badge](https://img.shields.io/badge/AI_Agents-5B4BBD?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Prompt_Engineering-0A9396?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-0A9396?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)" />
-\</p>
-
-### 📊 Data Science & Analytics
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" />
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)" />
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-\</p>
-
-### 🗄️ Databases & Backend
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,nodejs&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,firebase,nodejs\&theme=dark)" />
-\</p>
-
-### ⚙️ Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,streamlit&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,streamlit\&theme=dark)" />
-\</p>
+- 🤖 Interested in **Artificial Intelligence, Generative AI & Machine Learning**
+- 📊 Passionate about **Data Science, Analytics & Visualization**
+- 🐍 Working with **Python, SQL and Data Science libraries**
+- 🧠 Exploring **LLMs, AI Agents & Prompt Engineering**
+- 📈 Interested in **Predictive Analytics & Business Intelligence**
+- 🚀 Always learning, experimenting and building practical solutions
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Tech Stack
 
-\<div align="center">
+**Programming Languages**
 
-### ☕ AI COFFEE BARISTA
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-\<a href="[https://github.com/siddhii0](https://github.com/siddhii0)">
-\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+**Data Science & Analytics**
 
-**An AI-powered conversational coffee recommendation assistant.**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-\</div>
+**Artificial Intelligence & Machine Learning**
 
-- 🤖 Conversational AI using Google Gemini.
-- 🧠 AI agent development using Google Agent Development Kit (ADK).
-- ☕ Personalized coffee recommendations based on customer preferences.
-- 🌡️ Recommendation factors include temperature, sweetness, strength and budget.
-- 📚 Menu retrieval using a structured product catalog.
-- 💬 Interactive conversational interface built with Streamlit.
+![Generative AI](https://img.shields.io/badge/Generative_AI-6C47C7?style=for-the-badge)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLM_Integration-8B5CF6?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-5B4BBD?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0A9396?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
 
-**Tech:** Python · Google Gemini · Google ADK · Streamlit · JSON
+**Databases**
 
-> Replace the project link above with your exact AI Coffee Barista repository URL if it is different from your profile URL.
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-\<details>
-\<summary>\<b>🛡️ Social Media Cyber Threat Detection\</b>\</summary>
+**Tools & Platforms**
 
-An intelligent cybersecurity-focused project designed to identify potential cyber threats and suspicious activities across social media platforms.
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-**Focus:** Cybersecurity · Threat Detection · Data Analysis
+---
 
-[View GitHub Profile](https://github.com/siddhii0)
+## 📂 Projects
 
-\</details>
+### ☕ AI Coffee Barista
+An AI-powered conversational coffee recommendation assistant built using Google Gemini and Google Agent Development Kit (ADK).
 
-\<details>
-\<summary>\<b>🍔 BiteBliss – Online Food Ordering System\</b>\</summary>
+- Conversational AI-powered coffee recommendations.
+- Personalized suggestions based on temperature, sweetness, coffee strength and budget.
+- Structured menu retrieval using a product catalog.
+- Interactive chat interface using Streamlit.
 
-An online food ordering platform with authentication, order management, order tracking and an administrative panel.
+**Technologies:** Python, Google Gemini, Google ADK, Streamlit, JSON
 
-**Tech:** PHP · MySQL
+[![Explore Project](https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siddhii0)
 
-[View Repository](https://github.com/siddhii0/BiteBliss)
+### 🛡️ Social Media Cyber Threat Detection
 
-\</details>
+An intelligent cybersecurity project focused on identifying potential cyber threats and suspicious activities across social media platforms.
 
-\<details>
-\<summary>\<b>🏥 MediSafe – Health Monitoring Application\</b>\</summary>
+**Focus:** Cybersecurity, Threat Detection, Data Analysis
 
-A health monitoring application designed to manage health-related information with backend API integration.
+[![Explore Project](https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siddhii0/social-media-cyber-threat-detection)
 
-**Tech:** Node.js · MongoDB · Dart
+### 🍔 BiteBliss
 
-\</details>
+Online food ordering portal featuring authentication, order tracking, order management and an admin panel.
+
+**Technologies:** PHP, MySQL
+
+[![Explore Project](https://img.shields.io/badge/Explore_Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siddhii0/BiteBliss)
+
+### 🏥 MediSafe
+
+Health monitoring application with real-time data tracking and API backend integration.
+
+**Technologies:** Node.js, MongoDB, Dart
 
 ---
 
 ## 🌱 Currently Exploring
 
-- Machine Learning and Predictive Analytics
-- Generative AI and Large Language Models
-- AI Agents and Agentic Workflows
-- Retrieval-Augmented Generation (RAG)
-- Exploratory Data Analysis
-- Advanced SQL and Data Visualization
-- Cloud Data Platforms and AI Applications
+- 🤖 Machine Learning and Predictive Analytics
+- 🧠 Generative AI and Large Language Models
+- 🔗 AI Agents and Agentic Workflows
+- 📊 Exploratory Data Analysis and Data Visualization
+- 🗄️ Advanced SQL — Window Functions, CTEs and Query Optimization
+- ☁️ Cloud Data Platforms — Google BigQuery and AWS
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Stats
 
-\<div align="center">
+<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=siddhii0&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=siddhii0\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+![Siddhi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=siddhii0&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=siddhii0&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhii0\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siddhii0&layout=compact&theme=tokyonight&hide_border=true)
 
-\<br/>
+![GitHub Streak](https://streak-stats.demolab.com?user=siddhii0&theme=tokyonight&hide_border=true)
 
-\<img src="[https://streak-stats.demolab.com?user=siddhii0&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=siddhii0\&theme=tokyonight\&hide_border=true)" width="90%" />
+![Siddhi's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=siddhii0&theme=tokyo-night&hide_border=true)
 
-\</div>
-
----
-
-## 📊 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=siddhii0&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=siddhii0\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
-
-\</div>
+</div>
 
 ---
 
-## 🐍 Contribution Snake
+<div align="center">
 
-\<div align="center">
+### 💜 DATA • AI • INNOVATION
 
-\<img src="[https://raw.githubusercontent.com/siddhii0/siddhii0/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/siddhii0/siddhii0/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution snake animation" />
+*Turning data into insights and ideas into intelligent solutions.*
 
-\</div>
-
----
-
-\<div align="center">
-
-### 💜 DATA • INTELLIGENCE • INNOVATION
-
-*Exploring possibilities. Building intelligence. Creating impact.*
-
-\<a href="[https://github.com/siddhii0?tab=repositories](https://github.com/siddhii0?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore_My_Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_Repositories-8B5CF6?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
-
-\</div>
+</div>
